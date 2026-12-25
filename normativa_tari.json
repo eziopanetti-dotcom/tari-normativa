@@ -85,82 +85,82 @@
   "notes": [
     "File statico V16.3 da pubblicare su GitHub Pages. Modificare solo dopo verifica delle fonti ufficiali e incrementare configVersion."
   ],
-  "checkedAt": "2026-12-24T22:50:21+00:00",
+  "checkedAt": "2026-12-25T05:56:04+00:00",
   "sourceStatus": [
     {
       "name": "Gazzetta Ufficiale",
       "url": "https://www.gazzettaufficiale.it/eli/id/2025/12/13/25A06705",
-      "checkedAt": "2026-12-24T22:50:21+00:00",
+      "checkedAt": "2026-12-25T05:56:04+00:00",
       "status": "OK",
       "httpStatus": 200,
       "message": "Fonte raggiunta; riscontri: 10 dicembre 2025",
-      "elapsedMs": 5287,
+      "elapsedMs": 5723,
       "responseBytes": 17205,
       "contentType": "text/html;charset=UTF-8"
     },
     {
       "name": "Normattiva Open Data",
       "url": "https://dati.normattiva.it/",
-      "checkedAt": "2026-12-24T22:50:26+00:00",
+      "checkedAt": "2026-12-25T05:56:10+00:00",
       "status": "OK",
       "httpStatus": 200,
       "message": "Fonte raggiunta; riscontri: OpenData",
-      "elapsedMs": 2677,
+      "elapsedMs": 2913,
       "responseBytes": 57078,
       "contentType": "text/html"
     },
     {
       "name": "Roma Capitale - TARI",
       "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF656833",
-      "checkedAt": "2026-12-24T22:50:29+00:00",
+      "checkedAt": "2026-12-25T05:56:13+00:00",
       "status": "ERRORE",
       "httpStatus": null,
       "message": "<urlopen error timed out>",
-      "elapsedMs": 25393
+      "elapsedMs": 25287
     },
     {
       "name": "Roma Capitale - Deliberazioni",
       "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF41468",
-      "checkedAt": "2026-12-24T22:50:54+00:00",
+      "checkedAt": "2026-12-25T05:56:38+00:00",
       "status": "ERRORE",
       "httpStatus": null,
       "message": "<urlopen error timed out>",
-      "elapsedMs": 25256
+      "elapsedMs": 25238
     },
     {
       "name": "AMA Roma - Normativa TARI",
       "url": "https://www.amaroma.it/it/tari/normativa",
-      "checkedAt": "2026-12-24T22:51:19+00:00",
+      "checkedAt": "2026-12-25T05:57:03+00:00",
       "status": "BLOCCO_ACCESSO",
       "httpStatus": 403,
       "message": "AMA blocca la richiesta automatizzata con HTTP 403; verifica equivalente non conclusiva: <urlopen error timed out>",
-      "elapsedMs": 25987,
+      "elapsedMs": 25944,
       "verificationUrl": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF656833"
     },
     {
       "name": "AMA Roma - Ravvedimento operoso",
       "url": "https://www.amaroma.it/it/tari/ravvedimento-operoso",
-      "checkedAt": "2026-12-24T22:51:45+00:00",
+      "checkedAt": "2026-12-25T05:57:29+00:00",
       "status": "BLOCCO_ACCESSO",
       "httpStatus": 403,
       "message": "AMA blocca la richiesta automatizzata con HTTP 403; verifica equivalente non conclusiva: <urlopen error timed out>",
-      "elapsedMs": 25674,
+      "elapsedMs": 25709,
       "verificationUrl": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF1200274"
     },
     {
       "name": "ARERA - Perequazione rifiuti",
       "url": "https://www.arera.it/fileadmin/allegati/docs/25/allegato-a-355-25-rif-aggiornato.pdf",
-      "checkedAt": "2026-12-24T22:52:11+00:00",
+      "checkedAt": "2026-12-25T05:57:55+00:00",
       "status": "DA_VERIFICARE",
       "httpStatus": 200,
       "message": "Fonte raggiunta, ma nessun riscontro configurato trovato",
-      "elapsedMs": 899,
+      "elapsedMs": 903,
       "responseBytes": 20,
       "contentType": "text/plain; charset=utf-8"
     }
   ],
   "monitoring": {
-    "checkedAt": "2026-12-24T22:50:21+00:00",
+    "checkedAt": "2026-12-25T05:56:04+00:00",
     "total": 7,
     "ok": 2,
     "directOk": 2,
